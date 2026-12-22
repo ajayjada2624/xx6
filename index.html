@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="XX6 Slots - a free, entertaining slots experience.">
+  <title>XX6 Slots</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="XX6 Slots home">
+      <span class="brand-mark">X<span>6</span></span>
+      <span class="brand-name">XX6 <b>SLOTS</b></span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="active" href="#game">Games</a>
+      <a href="#features">Features</a>
+      <a href="#how-to-play">How to play</a>
+    </nav>
+    <div class="balance" aria-label="Virtual coin balance">
+      <span class="coin">X</span>
+      <strong id="headerBalance">2,500</strong>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="game">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> FREE-PLAY ARCADE</p>
+        <h1>SPIN THE <em>XX6</em><br>JACKPOT</h1>
+        <p class="lead">Turn on the neon, choose your bet, and chase the biggest combo on the reels.</p>
+        <div class="stat-row">
+          <div><strong>18+</strong><span>ENTERTAINMENT</span></div>
+          <div><strong>100%</strong><span>NO REAL MONEY</span></div>
+          <div><strong>24/7</strong><span>INSTANT PLAY</span></div>
+        </div>
+      </div>
+
+      <div class="machine-wrap">
+        <div class="machine-glow"></div>
+        <div class="machine">
+          <div class="machine-brand">
+            <span>XX6</span>
+            <small>NEON JACKPOT</small>
+          </div>
+          <div class="payline" aria-hidden="true"></div>
+          <div class="reels" id="reels" aria-label="Slot machine reels">
+            <div class="reel" data-reel="0"><div class="symbol"><span>7</span></div></div>
+            <div class="reel" data-reel="1"><div class="symbol"><span>◆</span></div></div>
+            <div class="reel" data-reel="2"><div class="symbol"><span>★</span></div></div>
+          </div>
+          <div class="win-strip">
+            <span id="statusText">READY TO SPIN</span>
+          </div>
+          <div class="machine-controls">
+            <div class="control">
+              <small>BET</small>
+              <div class="stepper">
+                <button id="betDown" aria-label="Decrease bet">−</button>
+                <strong id="betValue">50</strong>
+                <button id="betUp" aria-label="Increase bet">+</button>
+              </div>
+            </div>
+            <button class="spin-button" id="spinButton" type="button">
+              <span>SPIN</span>
+            </button>
+            <div class="control">
+              <small>WIN</small>
+              <strong class="win-value" id="winValue">0</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <article>
+        <div class="feature-icon">✦</div>
+        <div><h2>Instant action</h2><p>Fast spins with smooth reel animation.</p></div>
+      </article>
+      <article>
+        <div class="feature-icon">♛</div>
+        <div><h2>Big combos</h2><p>Match symbols to unlock virtual wins.</p></div>
+      </article>
+      <article>
+        <div class="feature-icon">◉</div>
+        <div><h2>Daily reset</h2><p>Free coins keep the fun moving.</p></div>
+      </article>
+    </section>
+
+    <section class="how" id="how-to-play">
+      <p class="eyebrow"><span></span> HOW TO PLAY</p>
+      <h2>Three steps. One big spin.</h2>
+      <div class="steps">
+        <article><b>01</b><h3>Set your bet</h3><p>Use the controls to choose a virtual bet.</p></article>
+        <article><b>02</b><h3>Hit spin</h3><p>Watch all three reels find their rhythm.</p></article>
+        <article><b>03</b><h3>Match symbols</h3><p>Three matching icons pay the highest prize.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">
+      <span class="brand-mark">X<span>6</span></span>
+      <span class="brand-name">XX6 <b>SLOTS</b></span>
+    </a>
+    <p>For entertainment only. No real-money wagering or prizes.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
