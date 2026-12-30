@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xx-6.in/sitemap.xml
